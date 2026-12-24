@@ -353,3 +353,8 @@ block replay until reconciled. Existing channels, messages, and settings are pre
 See [daily work and deployment](docs/daily-work.md) for behavior, setup, API routes, and limits.
 
 <!-- GitAds-Verify: 1A5DFFA5C0ADAF6B55C4A5702B5BE417 -->
+
+[![Sponsored by GitAds](https://gitads.dev/v1/ad-serve?source=syrex1013%2Fthreatduet%40github&report=1)](https://gitads.dev/v1/ad-track?source=syrex1013%2Fthreatduet%40github)
+
+[![Report](https://gitads.dev/report-ad-flag.svg)](https://gitads.dev/report-ad?source=syrex1013%2Fthreatduet%40github "Report this sponsored post")
+
